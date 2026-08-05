@@ -1,0 +1,52 @@
+#ifndef _TESTCONSTANTS_H
+#define _TESTCONSTANTS_H
+
+//buttons' IDs
+const UINT BUTTON_STT = 1110;
+const UINT BUTTON_ONE = 1111;
+const UINT BUTTON_TWO = 1112;
+const UINT BUTTON_THREE = 1113;
+const UINT BUTTON_FOUR = 1114;
+const UINT BUTTON_FIVE = 1115;
+//distant between 2 button
+const int DIS_BTN=0;
+//button size
+const int BUTTON_WIDTH = 173;
+const int BUTTON_HEIGHT = 43;
+
+
+//buttons positions
+const CPoint BTNONE_LOCATION(0, 45);
+const CPoint BTNTWO_LOCATION(0, 45+BUTTON_HEIGHT+DIS_BTN);
+const CPoint BTNTHREE_LOCATION(0, 45+(BUTTON_HEIGHT+DIS_BTN)*2);
+const CPoint BTNFOUR_LOCATION(0,45+(BUTTON_HEIGHT+DIS_BTN)*3);
+const CPoint BTNFIVE_LOCATION(0,45+(BUTTON_HEIGHT+DIS_BTN)*4);
+
+
+
+
+//define button for acq sub tab
+const UINT BTTN_ACQSUB=2222;
+const UINT BTTN_DISSUB=2221;
+
+const int TABSUB_DIS=1;
+const int TABSUB_WIDTH=92;
+const int TABSUB_HEIGHT=30;
+
+const CPoint TABSUB_BTNONE_LC(0,0);
+const CPoint TABSUB_BTNTWO_LC(45+TABSUB_WIDTH+1);
+const CPoint TABSUB_BTNTHREE_LC(45+2*(TABSUB_WIDTH+1));
+const CPoint TABSUB_BTNFOUR_LC(45+3*(TABSUB_WIDTH+1));
+const CPoint TABSUB_BTNFIVE_LC(45+4*(TABSUB_WIDTH+1));
+
+//define button for sum,infor,para..
+const UINT BTTN_SUMTAB=3000;
+const UINT BTTN_INFORTAB=3001;
+const UINT BTTN_PARATAB=3002;
+const UINT BTTN_STOPTAB=3003;
+const UINT BTTN_ANATAB=3004;
+
+
+
+
+#endif

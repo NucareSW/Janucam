@@ -1,0 +1,41 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+ipch/
+
+# Build output
+*.obj
+*.pch
+*.ilk
+*.pdb
+*.idb
+*.exe
+*.dll
+*.exp
+*.lib
+
+# Visual Studio cache
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.ncb
+
+# User settings
+*.suo
+*.user
+
+# Logs
+UpgradeLog.htm
+
+Backup/
+1122/
+BreastSample/
+ROISaved/
+ID11/
+ID_Test_Count/
+ID_Thyroid_Count/
+DatabaseTB.mdb
+Dicomtemp.dcm

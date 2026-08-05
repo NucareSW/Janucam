@@ -1,0 +1,577 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{9BC3948A-EE0F-465D-BC91-2D7C026F7063}</ProjectGuid>
+    <RootNamespace>YanuCam</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>Static</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>14.0.25431.1</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+      <AdditionalDependencies>legacy_stdio_definitions.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>.\..\lib\x86\cyapi.lib;legacy_stdio_definitions.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ManifestFile>FoodScan.exe.manifest</ManifestFile>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AcqAcqSubTabCtrl.cpp" />
+    <ClCompile Include="AcqDisp.cpp" />
+    <ClCompile Include="AcqSubTab.cpp" />
+    <ClCompile Include="AcqSubTabCtrl.cpp" />
+    <ClCompile Include="AddCamPre.cpp" />
+    <ClCompile Include="AnalyzerSubTab.cpp" />
+    <ClCompile Include="AnaROI.cpp" />
+    <ClCompile Include="BitmapPickerCombo.cpp" />
+    <ClCompile Include="BreastStd.cpp" />
+    <ClCompile Include="BufferDC.cpp" />
+    <ClCompile Include="ButtonNC.cpp" />
+    <ClCompile Include="ButtonPNG.cpp" />
+    <ClCompile Include="ClientSocket.cpp" />
+    <ClCompile Include="ClrBk.cpp" />
+    <ClCompile Include="ClrBk_Frm1.cpp" />
+    <ClCompile Include="ClrBk_Frm2.cpp" />
+    <ClCompile Include="ColorBar.cpp" />
+    <ClCompile Include="ColorCtrl.cpp" />
+    <ClCompile Include="ColorCtrl_Frm1.cpp" />
+    <ClCompile Include="ColorCtrl_Frm2.cpp" />
+    <ClCompile Include="CompareROI.cpp" />
+    <ClCompile Include="CompareROI1.cpp" />
+    <ClCompile Include="CompareROI_graph.cpp" />
+    <ClCompile Include="CoolButtonNuc.cpp" />
+    <ClCompile Include="CorrectPatientInfor.cpp" />
+    <ClCompile Include="DataZoomin.cpp" />
+    <ClCompile Include="Det1Data.cpp" />
+    <ClCompile Include="Det1Grph.cpp" />
+    <ClCompile Include="DetZooGrph.cpp" />
+    <ClCompile Include="DICOM.cpp" />
+    <ClCompile Include="DicomLib.cpp" />
+    <ClCompile Include="DisSeriImgGrph.cpp" />
+    <ClCompile Include="DrawROI.cpp" />
+    <ClCompile Include="EditPatient.cpp" />
+    <ClCompile Include="EnBitmap.cpp" />
+    <ClCompile Include="FilterSetting.cpp" />
+    <ClCompile Include="FontNuc.cpp" />
+    <ClCompile Include="FrameSeries.cpp" />
+    <ClCompile Include="GaussDlg.cpp" />
+    <ClCompile Include="GetWorkList.cpp" />
+    <ClCompile Include="Graphwnd.cpp" />
+    <ClCompile Include="GuiButton.cpp" />
+    <ClCompile Include="HeadFoot.cpp" />
+    <ClCompile Include="HistData.cpp" />
+    <ClCompile Include="HistGrph.cpp" />
+    <ClCompile Include="ImageProcessors.cpp" />
+    <ClCompile Include="ImgAnaDetail.cpp" />
+    <ClCompile Include="ImgAnaDetailBG.cpp" />
+    <ClCompile Include="InsityData.cpp" />
+    <ClCompile Include="IntenGraphDetail.cpp" />
+    <ClCompile Include="IntenGraphDetailBG.cpp" />
+    <ClCompile Include="JointStd.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="MarginNuc.cpp" />
+    <ClCompile Include="MaxFlt.cpp" />
+    <ClCompile Include="MeanFlt.cpp" />
+    <ClCompile Include="MedianFilt.cpp" />
+    <ClCompile Include="MinFilt.cpp" />
+    <ClCompile Include="MyBtnNuc.cpp" />
+    <ClCompile Include="NewPatient.cpp" />
+    <ClCompile Include="NewStopCon.cpp" />
+    <ClCompile Include="PatientCtrl.cpp" />
+    <ClCompile Include="PatientManager.cpp" />
+    <ClCompile Include="PrintFrame.cpp" />
+    <ClCompile Include="PrintView.cpp" />
+    <ClCompile Include="QC.cpp" />
+    <ClCompile Include="QCCal.cpp" />
+    <ClCompile Include="QCCalDaily.cpp" />
+    <ClCompile Include="QCDaily.cpp" />
+    <ClCompile Include="Result_QC.cpp" />
+    <ClCompile Include="ROIGrph.cpp" />
+    <ClCompile Include="Selectimg.cpp" />
+    <ClCompile Include="SelectimgDlg.cpp" />
+    <ClCompile Include="SeriesImgBG.cpp" />
+    <ClCompile Include="SkinBottomCtrl.cpp" />
+    <ClCompile Include="SkinHeaderCtrl.cpp" />
+    <ClCompile Include="SkinHorizontalScrollbar.cpp" />
+    <ClCompile Include="SkinListCtrl.cpp" />
+    <ClCompile Include="SkinVerticleScrollbar.cpp" />
+    <ClCompile Include="Snake.cpp" />
+    <ClCompile Include="SpcData.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="TextProgressCtrl.cpp" />
+    <ClCompile Include="ThyroidAcq.cpp" />
+    <ClCompile Include="ThyroidAna.cpp" />
+    <ClCompile Include="ThyroidAna1.cpp" />
+    <ClCompile Include="ThyroidCpy.cpp" />
+    <ClCompile Include="ThyroidCtrlTab.cpp" />
+    <ClCompile Include="ThyroidInfor.cpp" />
+    <ClCompile Include="ThyroidInfoTab.cpp" />
+    <ClCompile Include="ThyroidParaTab.cpp" />
+    <ClCompile Include="ThyroidStd.cpp" />
+    <ClCompile Include="ThyroidSumTab.cpp" />
+    <ClCompile Include="WndResizer.cpp" />
+    <ClCompile Include="YanuCam.cpp" />
+    <ClCompile Include="YanuCamDoc.cpp" />
+    <ClCompile Include="YanuCamView.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AcqAcqSubTabCtrl.h" />
+    <ClInclude Include="AcqDisp.h" />
+    <ClInclude Include="AcqSubTab.h" />
+    <ClInclude Include="AcqSubTabCtrl.h" />
+    <ClInclude Include="AddCamPre.h" />
+    <ClInclude Include="AnalyzerSubTab.h" />
+    <ClInclude Include="AnaROI.h" />
+    <ClInclude Include="BitmapPickerCombo.h" />
+    <ClInclude Include="BreastStd.h" />
+    <ClInclude Include="BufferDC.h" />
+    <ClInclude Include="ClientSocket.h" />
+    <ClInclude Include="ClrBk.h" />
+    <ClInclude Include="ClrBk_Frm1.h" />
+    <ClInclude Include="ClrBk_Frm2.h" />
+    <ClInclude Include="ColorBar.h" />
+    <ClInclude Include="ColorCtrl.h" />
+    <ClInclude Include="ColorCtrl_Frm1.h" />
+    <ClInclude Include="ColorCtrl_Frm2.h" />
+    <ClInclude Include="CompareROI.h" />
+    <ClInclude Include="CompareROI1.h" />
+    <ClInclude Include="CompareROI_graph.h" />
+    <ClInclude Include="CoolButtonNuc.h" />
+    <ClInclude Include="CorrectPatientInfor.h" />
+    <ClInclude Include="DataZoomin.h" />
+    <ClInclude Include="Det1Data.h" />
+    <ClInclude Include="Det1Grph.h" />
+    <ClInclude Include="DetZooGrph.h" />
+    <ClInclude Include="DICOM.h" />
+    <ClInclude Include="DicomDiction.h" />
+    <ClInclude Include="DicomLib.h" />
+    <ClInclude Include="DisSeriImgGrph.h" />
+    <ClInclude Include="DrawROI.h" />
+    <ClInclude Include="EditPatient.h" />
+    <ClInclude Include="EnBitmap.h" />
+    <ClInclude Include="FilterSetting.h" />
+    <ClInclude Include="FontNuc.h" />
+    <ClInclude Include="FrameSeries.h" />
+    <ClInclude Include="GaussDlg.h" />
+    <ClInclude Include="GetWorkList.h" />
+    <ClInclude Include="Graphwnd.h" />
+    <ClInclude Include="HeadFoot.h" />
+    <ClInclude Include="HistData.h" />
+    <ClInclude Include="HistGrph.h" />
+    <ClInclude Include="ImageProcessors.h" />
+    <ClInclude Include="ImgAnaDetail.h" />
+    <ClInclude Include="ImgAnaDetailBG.h" />
+    <ClInclude Include="InsityData.h" />
+    <ClInclude Include="IntenGraphDetail.h" />
+    <ClInclude Include="IntenGraphDetailBG.h" />
+    <ClInclude Include="JointStd.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="MarginNuc.h" />
+    <ClInclude Include="MaxFlt.h" />
+    <ClInclude Include="MeanFlt.h" />
+    <ClInclude Include="MedianFilt.h" />
+    <ClInclude Include="MemDC1.h" />
+    <ClInclude Include="MinFilt.h" />
+    <ClInclude Include="MyBtnNuc.h" />
+    <ClInclude Include="NewPatient.h" />
+    <ClInclude Include="NewStopCon.h" />
+    <ClInclude Include="PatientCtrl.h" />
+    <ClInclude Include="PatientManager.h" />
+    <ClInclude Include="PrintFrame.h" />
+    <ClInclude Include="PrintView.h" />
+    <ClInclude Include="QC.h" />
+    <ClInclude Include="QCCal.h" />
+    <ClInclude Include="QCCalDaily.h" />
+    <ClInclude Include="QCDaily.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="Result_QC.h" />
+    <ClInclude Include="ROIGrph.h" />
+    <ClInclude Include="Selectimg.h" />
+    <ClInclude Include="SelectimgDlg.h" />
+    <ClInclude Include="SeriesImgBG.h" />
+    <ClInclude Include="Snake.h" />
+    <ClInclude Include="SpcData.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="TextProgressCtrl.h" />
+    <ClInclude Include="ThyroidAcq.h" />
+    <ClInclude Include="ThyroidAna.h" />
+    <ClInclude Include="ThyroidAna1.h" />
+    <ClInclude Include="ThyroidCpy.h" />
+    <ClInclude Include="ThyroidCtrlTab.h" />
+    <ClInclude Include="ThyroidInfor.h" />
+    <ClInclude Include="ThyroidInfoTab.h" />
+    <ClInclude Include="ThyroidParaTab.h" />
+    <ClInclude Include="ThyroidStd.h" />
+    <ClInclude Include="ThyroidSumTab.h" />
+    <ClInclude Include="WndResizer.h" />
+    <ClInclude Include="YanuCam.h" />
+    <ClInclude Include="YanuCamDoc.h" />
+    <ClInclude Include="YanuCamView.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\sanghien icon\Acq_btn_Anal1.png" />
+    <Image Include="..\..\..\sanghien icon\Acq_btn_Anal_on1.png" />
+    <Image Include="res\ .png" />
+    <Image Include="res\123.bmp" />
+    <Image Include="res\Acqbtn1.bmp" />
+    <Image Include="res\Acqbtn2.bmp" />
+    <Image Include="res\Acq_bg2.png" />
+    <Image Include="res\Acq_bg2_L.png" />
+    <Image Include="res\Acq_bg2_R.png" />
+    <Image Include="res\Acq_btn_Acq.bmp" />
+    <Image Include="res\Acq_btn_Acq.png" />
+    <Image Include="res\Acq_btn_Acq_on.bmp" />
+    <Image Include="res\Acq_btn_Acq_on.png" />
+    <Image Include="res\Acq_btn_Anal.bmp" />
+    <Image Include="res\Acq_btn_Anal.png" />
+    <Image Include="res\Acq_btn_Anal1.bmp" />
+    <Image Include="res\Acq_btn_Anal1.png" />
+    <Image Include="res\Acq_btn_Anal_on.bmp" />
+    <Image Include="res\Acq_btn_Anal_on.png" />
+    <Image Include="res\Acq_btn_Anal_on1.bmp" />
+    <Image Include="res\Acq_btn_Anal_on1.png" />
+    <Image Include="res\acq_btn_bar.png" />
+    <Image Include="res\acq_btn_finish.png" />
+    <Image Include="res\Acq_btn_infor.png" />
+    <Image Include="res\Acq_btn_infor1.bmp" />
+    <Image Include="res\acq_btn_information.bmp" />
+    <Image Include="res\acq_btn_information.png" />
+    <Image Include="res\acq_btn_information_on.bmp" />
+    <Image Include="res\acq_btn_information_on.png" />
+    <Image Include="res\Acq_btn_infor_on.bmp" />
+    <Image Include="res\Acq_btn_infor_on.png" />
+    <Image Include="res\Acq_btn_last.png" />
+    <Image Include="res\acq_btn_Para.bmp" />
+    <Image Include="res\acq_btn_Para.png" />
+    <Image Include="res\acq_btn_Para_on.bmp" />
+    <Image Include="res\acq_btn_Para_on.png" />
+    <Image Include="res\Acq_btn_Print1.bmp" />
+    <Image Include="res\Acq_btn_Print1.png" />
+    <Image Include="res\Acq_btn_Print_on.bmp" />
+    <Image Include="res\Acq_btn_Print_on.png" />
+    <Image Include="res\acq_btn_stop.bmp" />
+    <Image Include="res\acq_btn_stop.png" />
+    <Image Include="res\acq_btn_stop_on.bmp" />
+    <Image Include="res\acq_btn_stop_on.png" />
+    <Image Include="res\acq_btn_summ.bmp" />
+    <Image Include="res\acq_btn_summ.png" />
+    <Image Include="res\acq_btn_summ_on.bmp" />
+    <Image Include="res\acq_btn_summ_on.png" />
+    <Image Include="res\addimg1.bmp" />
+    <Image Include="res\background_right.png" />
+    <Image Include="res\background_top.png" />
+    <Image Include="res\bar_grayScale.png" />
+    <Image Include="res\bg_infor.bmp" />
+    <Image Include="res\bg_infor.png" />
+    <Image Include="res\bg_infor_right.bmp" />
+    <Image Include="res\bg_infor_right.png" />
+    <Image Include="res\bg_searc.png" />
+    <Image Include="res\bg_top.png" />
+    <Image Include="res\bg_workf.png" />
+    <Image Include="res\bitmap10.bmp" />
+    <Image Include="res\bitmap3.bmp" />
+    <Image Include="res\btn_add.png" />
+    <Image Include="res\btn_add_.png" />
+    <Image Include="res\btn_beas.png" />
+    <Image Include="res\btn_brea.png" />
+    <Image Include="res\btn_Calculation.png" />
+    <Image Include="res\btn_Calculation_on.png" />
+    <Image Include="res\btn_cal_uni.png" />
+    <Image Include="res\btn_cal_uni_on.png" />
+    <Image Include="res\btn_color.png" />
+    <Image Include="res\btn_daily_reset.png" />
+    <Image Include="res\btn_daily_reset_on.png" />
+    <Image Include="res\btn_dc.png" />
+    <Image Include="res\btn_dc_on.png" />
+    <Image Include="res\btn_del.png" />
+    <Image Include="res\btn_delete.png" />
+    <Image Include="res\btn_delete_on.png" />
+    <Image Include="res\btn_delete_roi.png" />
+    <Image Include="res\btn_delete_roi_on.png" />
+    <Image Include="res\btn_del_.png" />
+    <Image Include="res\btn_detail_inten.png" />
+    <Image Include="res\btn_detail_inten_on.png" />
+    <Image Include="res\btn_detail__inten.png" />
+    <Image Include="res\btn_detail__inten_on.png" />
+    <Image Include="res\btn_edit.png" />
+    <Image Include="res\btn_ell.png" />
+    <Image Include="res\btn_ell_on.png" />
+    <Image Include="res\btn_filter.png" />
+    <Image Include="res\btn_fram_compare.png" />
+    <Image Include="res\btn_fram_compare_on.png" />
+    <Image Include="res\btn_get_bg.png" />
+    <Image Include="res\btn_get_bg_on.png" />
+    <Image Include="res\btn_header.png" />
+    <Image Include="res\btn_join.png" />
+    <Image Include="res\btn_load_roi.png" />
+    <Image Include="res\btn_load_roi_on.png" />
+    <Image Include="res\btn_margin.png" />
+    <Image Include="res\btn_open_img.png" />
+    <Image Include="res\btn_open_img_on.png" />
+    <Image Include="res\btn_pati.png" />
+    <Image Include="res\btn_peak_det.png" />
+    <Image Include="res\btn_peak_det_on.png" />
+    <Image Include="res\btn_ploygon.png" />
+    <Image Include="res\btn_ploygon_on.png" />
+    <Image Include="res\btn_print.png" />
+    <Image Include="res\btn_printset.png" />
+    <Image Include="res\btn_print_on.png" />
+    <Image Include="res\btn_qc.png" />
+    <Image Include="res\btn_qc_on.png" />
+    <Image Include="res\btn_rect.png" />
+    <Image Include="res\btn_rect_on.png" />
+    <Image Include="res\btn_refr.png" />
+    <Image Include="res\btn_reset.png" />
+    <Image Include="res\btn_reset_on.png" />
+    <Image Include="res\btn_reset_roi.png" />
+    <Image Include="res\btn_reset_roi_on.png" />
+    <Image Include="res\btn_rotate.png" />
+    <Image Include="res\btn_rotate_on.png" />
+    <Image Include="res\btn_save.png" />
+    <Image Include="res\btn_save_jpeg.png" />
+    <Image Include="res\btn_save_jpeg1.png" />
+    <Image Include="res\btn_save_jpeg1_on.png" />
+    <Image Include="res\btn_save_jpeg_on.png" />
+    <Image Include="res\btn_save_on.png" />
+    <Image Include="res\btn_save_roi.png" />
+    <Image Include="res\btn_save_roi_on.png" />
+    <Image Include="res\btn_sear.png" />
+    <Image Include="res\btn_stud.png" />
+    <Image Include="res\btn_thyr.png" />
+    <Image Include="res\btn_update.png" />
+    <Image Include="res\btn_update_en_uni.png" />
+    <Image Include="res\btn_update_en_uni_on.png" />
+    <Image Include="res\btn_update_on.png" />
+    <Image Include="res\button_add.png" />
+    <Image Include="res\button_add_ON.png" />
+    <Image Include="res\button_delete.png" />
+    <Image Include="res\button_delete_ON.png" />
+    <Image Include="res\button_dir.png" />
+    <Image Include="res\button_dir_on.png" />
+    <Image Include="res\button_edit.png" />
+    <Image Include="res\button_edit_ON.png" />
+    <Image Include="res\button_fullscreen.png" />
+    <Image Include="res\button_fullscreen_on.png" />
+    <Image Include="res\button_infor.png" />
+    <Image Include="res\button_infor_ON.png" />
+    <Image Include="res\button_insert.png" />
+    <Image Include="res\button_insert_ON.png" />
+    <Image Include="res\button_open.png" />
+    <Image Include="res\button_pause.png" />
+    <Image Include="res\button_pause_on.png" />
+    <Image Include="res\button_play.png" />
+    <Image Include="res\button_play_on.png" />
+    <Image Include="res\button_refresh.png" />
+    <Image Include="res\button_refresh_ON.png" />
+    <Image Include="res\button_save.png" />
+    <Image Include="res\button_save_on.png" />
+    <Image Include="res\button_search.png" />
+    <Image Include="res\button_search_ON.png" />
+    <Image Include="res\button_stop.png" />
+    <Image Include="res\button_stop_on.png" />
+    <Image Include="res\button_sync.png" />
+    <Image Include="res\button_sync_on.png" />
+    <Image Include="res\ColumnHeaderEnd.bmp" />
+    <Image Include="res\ColumnHeaderSpan.bmp" />
+    <Image Include="res\ColumnHeaderStart.bmp" />
+    <Image Include="res\Displaybtn1.bmp" />
+    <Image Include="res\Displaybtn2.bmp" />
+    <Image Include="res\film_icon.png" />
+    <Image Include="res\folder_icon.png" />
+    <Image Include="res\folder_yellow.bmp" />
+    <Image Include="res\gray_ctrl.png" />
+    <Image Include="res\gray_in.png" />
+    <Image Include="res\gray_out.png" />
+    <Image Include="res\HorizontalScrollBarLeftArrow.bmp" />
+    <Image Include="res\HorizontalScrollBarRightArrow.bmp" />
+    <Image Include="res\HorizontalScrollBarSpan.bmp" />
+    <Image Include="res\HorizontalScrollBarThumb.bmp" />
+    <Image Include="res\icon_gray.png" />
+    <Image Include="res\icon_zoom.png" />
+    <Image Include="res\infor_box.png" />
+    <Image Include="res\infor_box2.png" />
+    <Image Include="res\infor_box3.png" />
+    <Image Include="res\JanuCamIcon2.ico" />
+    <Image Include="res\Localdatase.bmp" />
+    <Image Include="res\Margins.bmp" />
+    <Image Include="res\patient_icon.png" />
+    <Image Include="res\png00001.png" />
+    <Image Include="res\png00002.png" />
+    <Image Include="res\png00003.png" />
+    <Image Include="res\png00004.png" />
+    <Image Include="res\png00005.png" />
+    <Image Include="res\png00006.png" />
+    <Image Include="res\PresetExit1.bmp" />
+    <Image Include="res\PresetExit2.bmp" />
+    <Image Include="res\PresetSelect1.bmp" />
+    <Image Include="res\PresetSelect2.bmp" />
+    <Image Include="res\print_box1.png" />
+    <Image Include="res\scheduler.bmp" />
+    <Image Include="res\Search_bar.png" />
+    <Image Include="res\serieslistmanger.BMP" />
+    <Image Include="res\StudyListManger.bmp" />
+    <Image Include="res\Study_breast.png" />
+    <Image Include="res\Study_breast1.png" />
+    <Image Include="res\Study_joint.png" />
+    <Image Include="res\Study_joint1.png" />
+    <Image Include="res\Study_last.png" />
+    <Image Include="res\Study_thyroid.png" />
+    <Image Include="res\Study_thyrowiz.png" />
+    <Image Include="res\Study_title.png" />
+    <Image Include="res\tap_btn1.bmp" />
+    <Image Include="res\tap_btn1.png" />
+    <Image Include="res\tap_btn1_on.png" />
+    <Image Include="res\tap_btn2.bmp" />
+    <Image Include="res\tap_btn2.png" />
+    <Image Include="res\tap_btn2_on.png" />
+    <Image Include="res\Toolbar.bmp" />
+    <Image Include="res\Toolbar256.bmp" />
+    <Image Include="res\top.png" />
+    <Image Include="res\top_line.png" />
+    <Image Include="res\VerticleScrollBarDownArrow.bmp" />
+    <Image Include="res\VerticleScrollBarSpan.bmp" />
+    <Image Include="res\VerticleScrollBarThumb.bmp" />
+    <Image Include="res\VerticleScrollbarTop.bmp" />
+    <Image Include="res\VerticleScrollBarUpArrow.bmp" />
+    <Image Include="res\XSB_H_Dis.bmp" />
+    <Image Include="res\XSB_H_Dn.bmp" />
+    <Image Include="res\XSB_H_Hot.bmp" />
+    <Image Include="res\XSB_H_Up.bmp" />
+    <Image Include="res\XSB_V_Dis.bmp" />
+    <Image Include="res\XSB_V_Dn.bmp" />
+    <Image Include="res\XSB_V_Hot.bmp" />
+    <Image Include="res\XSB_V_Up.bmp" />
+    <Image Include="res\YanuCam.ico" />
+    <Image Include="res\YanuCamDoc.ico" />
+    <Image Include="res\Yn_icon.ico" />
+    <Image Include="res\zoom_ctrl _on.png" />
+    <Image Include="res\zoom_ctrl.png" />
+    <Image Include="res\zoom_ctrl_hung.png" />
+    <Image Include="res\zoom_in.png" />
+    <Image Include="res\zoom_in_clr_min.png" />
+    <Image Include="res\zoom_in_full.png" />
+    <Image Include="res\zoom_out.png" />
+    <Image Include="UserImages.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\Handcur.cur" />
+    <None Include="res\YanuCam.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="YanuCam.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="YanuCam.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

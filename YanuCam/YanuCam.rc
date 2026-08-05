@@ -1,0 +1,1538 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#include ""res\\YanuCam.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#include ""afxprint.rc""       // printing/print preview resources\r\n"
+    "#if !defined(_AFXDLL)\r\n"
+    "#include ""afxribbon.rc""              // MFC ribbon and control bar resources\r\n"
+    "#endif\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// PNG
+//
+
+IDB_BG_WORKFLOW         PNG                     "res\\background_right.png"
+IDB_BG_TOP              PNG                     "res\\background_top.png"
+IDB_BTN_ADD             PNG                     "res\\button_add.png"
+IDB_BTN_ADD_ON          PNG                     "res\\button_add_ON.png"
+IDB_BTN_DEL             PNG                     "res\\button_delete.png"
+IDB_BTN_DEL_ON          PNG                     "res\\button_delete_ON.png"
+IDB_BTN_EDIT            PNG                     "res\\button_edit.png"
+IDB_BTN_EDIT_ON         PNG                     "res\\button_edit_ON.png"
+IDB_BTN_PATIENT         PNG                     "res\\button_infor.png"
+IDB_BTN_PATIENT_ON      PNG                     "res\\button_infor_ON.png"
+IDB_BTN_REFRESH         PNG                     "res\\button_refresh.png"
+IDB_BTN_REFRESH_ON      PNG                     "res\\button_refresh_ON.png"
+IDB_BG_INFOR_BOX        PNG                     "res\\infor_box.png"
+IDB_BG_INFOR_BOX2       PNG                     "res\\infor_box2.png"
+IDB_BG_INFOR_BOX3       PNG                     "res\\infor_box3.png"
+IDB_BG_STUDY            PNG                     "res\\bg_infor_right.png"
+IDB_ICN_FILM            PNG                     "res\\film_icon.png"
+IDB_ICN_FOLDER          PNG                     "res\\folder_icon.png"
+IDB_ICON_PERSON         PNG                     "res\\patient_icon.png"
+IDB_STUDY_TOP_LINE      PNG                     "res\\top_line.png"
+IDB_BG_STD_ACQ          PNG                     "res\\Acq_bg2.png"
+IDB_STD_ACQ_BAR         PNG                     "res\\acq_btn_bar.png"
+IDB_STD_ACQ_FINISH      PNG                     "res\\acq_btn_finish.png"
+IDB_BTN_FULL_SCREEN     PNG                     "res\\button_fullscreen.png"
+IDB_BTN_FULL_SCREEN_ON  PNG                     "res\\button_fullscreen_on.png"
+IDB_BG_STD_ACQ_L        PNG                     "res\\Acq_bg2_L.png"
+IDB_BG_STD_ACQ_R        PNG                     "res\\Acq_bg2_R.png"
+IDB_GRAY_SCALE          PNG                     "res\\bar_grayScale.png"
+IDB_ICON_GRAY           PNG                     "res\\icon_gray.png"
+IDB_ICON_ZOOM           PNG                     "res\\icon_zoom.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP3             BITMAP                  "res\\bitmap3.bmp"
+IDB_ASD                 BITMAP                  "res\\123.bmp"
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// PNG
+//
+
+  IDB_TITLE_STUDY                      PNG                     "res\\Study_title.png"
+IDB_BG_SEARCH           PNG                     "res\\bg_searc.png"
+IDB_BG_TOP              PNG                     "res\\bg_top.png"
+IDB_BG_WORKFLOW         PNG                     "res\\bg_workf.png"
+IDB_BTN_ADD             PNG                     "res\\btn_add.png"
+IDB_BTN_ADD_ON          PNG                     "res\\btn_add_.png"
+IDB_BTN_BEAST           PNG                     "res\\btn_beas.png"
+IDB_BTN_BREAST_ON       PNG                     "res\\btn_brea.png"
+IDB_BTN_DEL             PNG                     "res\\btn_del.png"
+IDB_BTN_DEL_ON          PNG                     "res\\btn_del_.png"
+IDB_BTN_EDIT            PNG                     "res\\btn_edit.png"
+IDB_BTN_EDIT_ON         PNG                     "res\\button_edit_ON.png"
+IDB_BTN_JOINT           PNG                     "res\\btn_join.png"
+IDB_BTN_JOINT_ON        PNG                     "res\\png00002.png"
+IDB_BTN_PATIENT         PNG                     "res\\btn_pati.png"
+IDB_BTN_PATIENT_ON      PNG                     "res\\png00003.png"
+IDB_BTN_REFRESH         PNG                     "res\\btn_refr.png"
+IDB_BTN_REFRESH_ON      PNG                     "res\\png00004.png"
+IDB_BTN_SEARCH          PNG                     "res\\btn_sear.png"
+IDB_BTN_SEARCH_ON       PNG                     "res\\png00005.png"
+IDB_BTN_STUDY_LAST      PNG                     "res\\btn_stud.png"
+IDB_BTN_THYROID         PNG                     "res\\png00006.png"
+IDB_BTN_THYROID_ON      PNG                     "res\\btn_thyr.png"
+IDB_INFOR_THYROID_ST1   PNG                     "res\\Acq_btn_infor.png"
+IDB_INFOR_THYROID_ST2   PNG                     "res\\Acq_btn_infor_on.png"
+IDB_ACQ_THYROID_ST1     PNG                     "res\\Acq_btn_Acq.png"
+IDB_ACQ_THYROID_ST2     PNG                     "res\\Acq_btn_Acq_on.png"
+IDB_ANA_THYROID_ST2     PNG                     "res\\Acq_btn_Anal_on.png"
+IDB_ANA_THYROID_ST1     PNG                     "res\\Acq_btn_Anal.png"
+IDB_PRINT_THYROID_ST2   PNG                     "res\\Acq_btn_Print_on.png"
+IDB_PRINT_THYROID_ST1   PNG                     "res\\Acq_btn_Print1.png"
+IDB_BTN_SAVE            PNG                     "res\\button_save.png"
+IDB_BTN_SAVE_ON         PNG                     "res\\button_save_on.png"
+IDB_BTN_THYROID_LAST    PNG                     "res\\Acq_btn_last.png"
+IDB_PNG6                PNG                     "res\\Study_breast1.png"
+IDB_SUMBTN1_PNG         PNG                     "res\\acq_btn_summ.png"
+IDB_SUMBTN2_PNG         PNG                     "res\\acq_btn_summ_on.png"
+IDB_INFORBTN1_PNG       PNG                     "res\\acq_btn_information.png"
+IDB_INFORBTN2_PNG       PNG                     "res\\acq_btn_information_on.png"
+IDB_PARABTN1_PNG        PNG                     "res\\acq_btn_Para.png"
+IDB_PARABTN2_PNG        PNG                     "res\\acq_btn_Para_on.png"
+IDB_STOPCONDBTN1_PNG    PNG                     "res\\acq_btn_stop.png"
+IDB_STOPCONDBTN2_PNG    PNG                     "res\\acq_btn_stop_on.png"
+IDB_ANABTN1_PNg         PNG                     "res\\Acq_btn_Anal.png"
+IDB_ANABTN2_PNG         PNG                     "res\\Acq_btn_Anal_on.png"
+IDB_WORK_THYROID_ST1    PNG                     "res\\top.png"
+IDB_ANA_THYROID_PNG2    PNG                     "res\\Acq_btn_Anal_on1.png"
+IDB_ANA_THYROID_PNG1    PNG                     "res\\Acq_btn_Anal1.png"
+IDB_ACQBTN_PNG1         PNG                     "res\\tap_btn1.png"
+IDB_ACQBTN_PNG2         PNG                     "res\\tap_btn1_on.png"
+IDB_DISPLAYBTN_PNG1     PNG                     "res\\tap_btn2.png"
+IDB_DISPLAYBTN_PNG2     PNG                     "res\\tap_btn2_on.png"
+IDB_BTN_PAUSE1          PNG                     "res\\button_pause.png"
+IDB_BTN_START1          PNG                     "res\\button_play.png"
+IDB_BTN_DONE1           PNG                     "res\\button_stop.png"
+IDB_BTN_PAUSE2          PNG                     "res\\button_pause_on.png"
+IDB_BTN_START2          PNG                     "res\\button_play_on.png"
+IDB_BTN_DONE2           PNG                     "res\\button_stop_on.png"
+IDB_BITMAP_UPDATE1      PNG                     "res\\button_sync.png"
+IDB_BITMAP_UPDATE2      PNG                     "res\\button_sync_on.png"
+IDB_INSERT              PNG                     "res\\button_insert.png"
+IDB_INSERT_ON           PNG                     "res\\button_insert_ON.png"
+IDB_ZOOM_IN             PNG                     "res\\zoom_in.png"
+IDB_ZOOM_OUT            PNG                     "res\\zoom_out.png"
+IDB_ZOOM_CTRL_ON        PNG                     "res\\zoom_ctrl _on.png"
+IDB_ZOOM_CTRL           PNG                     "res\\zoom_ctrl.png"
+IDB_GRAY_CTRL           PNG                     "res\\gray_ctrl.png"
+IDB_GRAY_IN             PNG                     "res\\gray_in.png"
+IDB_GRAY_OUT            PNG                     "res\\gray_out.png"
+IDB_BTN_ROTATE          PNG                     "res\\btn_rotate.png"
+IDB_BTN_ROTATE_ON       PNG                     "res\\btn_rotate_on.png"
+IDB_BTN_RECT            PNG                     "res\\btn_rect.png"
+IDB_BTN_RECT_ON         PNG                     "res\\btn_rect_on.png"
+IDB_BTN_CIRCLE          PNG                     "res\\btn_ell.png"
+IDB_BTN_CIRCLE_ON       PNG                     "res\\btn_ell_on.png"
+IDB_PRINT_BOX1          PNG                     "res\\print_box1.png"
+IDB_PRINT_HEADER        PNG                     "res\\btn_header.png"
+IDB_PRINT_MARGIN        PNG                     "res\\btn_margin.png"
+IDB_PRINT_SETUP         PNG                     "res\\btn_printset.png"
+IDB_BTN_PRINT           PNG                     "res\\btn_print.png"
+IDB_BTN_PRINT_ON        PNG                     "res\\btn_print_on.png"
+IDB_BTN_POLY            PNG                     "res\\btn_ploygon.png"
+IDB_BTN_POLY_ON         PNG                     "res\\btn_ploygon_on.png"
+IDB_BTN_COLOR           PNG                     "res\\btn_color.png"
+IDB_BTN_FILTER          PNG                     "res\\btn_filter.png"
+IDB_BTN_RESET           PNG                     "res\\btn_reset.png"
+IDB_BTN_RESET_ON        PNG                     "res\\btn_reset_on.png"
+IDB_BTN_SAVEIMAG        PNG                     "res\\btn_save.png"
+IDB_BTN_SAVEIMAG_ON     PNG                     "res\\btn_save_on.png"
+IDB_DETAIL_INTEN        PNG                     "res\\btn_detail_inten.png"
+IDB_DETAIL_INTEN_ON     PNG                     "res\\btn_detail_inten_on.png"
+IDB_BTN_QC_ON           PNG                     "res\\btn_qc_on.png"
+IDB_BTN_QC              PNG                     "res\\btn_qc.png"
+IDB_CALCULATION_ON      PNG                     "res\\btn_Calculation_on.png"
+IDB_CALCULATION         PNG                     "res\\btn_Calculation.png"
+IDB_BTN_DC_ON           PNG                     "res\\btn_dc_on.png"
+IDB_BTN_DC              PNG                     "res\\btn_dc.png"
+IDB_PEAK_DET_ON         PNG                     "res\\btn_peak_det_on.png"
+IDB_PEAK_DET            PNG                     "res\\btn_peak_det.png"
+IDB_BTN_UPDATE          PNG                     "res\\btn_update.png"
+IDB_BTN_UPDATE_ON       PNG                     "res\\btn_update_on.png"
+IDB_BTN_DAILY_RESET     PNG                     "res\\btn_daily_reset.png"
+IDB_BTN_DAILY_RESET_ON  PNG                     "res\\btn_daily_reset_on.png"
+IDB_BTN_CAL_UNI         PNG                     "res\\btn_cal_uni.png"
+IDB_BTN_CAL_UNI_ON      PNG                     "res\\btn_cal_uni_on.png"
+IDB_BTN_UPDATE_EN_UNI_ON PNG                     "res\\btn_update_en_uni_on.png"
+IDB_BTN_UPDATE_EN_UNI   PNG                     "res\\btn_update_en_uni.png"
+IDB_BTN_FRAME_COMPARE   PNG                     "res\\btn_fram_compare.png"
+IDB_BTN_FRAME_COMPARE_ON PNG                     "res\\btn_fram_compare_on.png"
+IDB_BTN_OPEN            PNG                     "res\\button_open.png"
+IDB_BTN_DIR             PNG                     "res\\button_dir.png"
+IDB_BTN_DIR_ON          PNG                     "res\\button_dir_on.png"
+IDB_BTN_DELETE          PNG                     "res\\btn_delete.png"
+IDB_BTN_DELETE_ON       PNG                     "res\\btn_delete_on.png"
+IDB_BTN_GET_BG_ON       PNG                     "res\\btn_get_bg_on.png"
+IDB_BTN_GET_BG          PNG                     "res\\btn_get_bg.png"
+IDB_BTN_DELETE_ROI_ON   PNG                     "res\\btn_delete_roi_on.png"
+IDB_BTN_DELETE_ROI      PNG                     "res\\btn_delete_roi.png"
+IDB_BTN_RESET_ROI       PNG                     "res\\btn_reset_roi.png"
+IDB_BTN_RESET_ROI_ON    PNG                     "res\\btn_reset_roi_on.png"
+IDB_BTN_SAVE_ROI_ON     PNG                     "res\\btn_save_roi_on.png"
+IDB_BTN_SAVE_ROI        PNG                     "res\\btn_save_roi.png"
+IDB_BTN_OPEN_IMAGE_ON   PNG                     "res\\btn_open_img_on.png"
+IDB_BTN_OPEN_IMAGE      PNG                     "res\\btn_open_img.png"
+IDB_BTN_LOAD_ROI_ON     PNG                     "res\\btn_load_roi_on.png"
+IDB_BTN_LOAD_ROI        PNG                     "res\\btn_load_roi.png"
+IDB_ZOOM_IN_CLR_MIN     PNG                     "res\\zoom_in_clr_min.png"
+IDB_COLOR_FULL          PNG                     "res\\zoom_in_full.png"
+IDB_ZOOM_CTRL_MH        PNG                     "res\\zoom_ctrl_hung.png"
+IDB_BTN_SAVE_JPEG       PNG                     "res\\btn_save_jpeg.png"
+IDB_BTN_SAVE_JPEG_ON    PNG                     "res\\btn_save_jpeg_on.png"
+IDB_SAVE_JPEG1_ON       PNG                     "res\\btn_save_jpeg1_on.png"
+IDB_SAVE_JPEG1          PNG                     "res\\btn_save_jpeg1.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_MAINFRAME           BITMAP                  "res\\Toolbar.bmp"
+IDR_MAINFRAME_256       BITMAP                  "res\\Toolbar256.bmp"
+IDB_COLUMNHEADER_END    BITMAP                  "res\\ColumnHeaderEnd.bmp"
+IDB_COLUMNHEADER_SPAN   BITMAP                  "res\\ColumnHeaderSpan.bmp"
+IDB_COLUMNHEADER_START  BITMAP                  "res\\ColumnHeaderStart.bmp"
+IDB_HORIZONTAL_SCROLLBAR_LEFTARROW BITMAP                  "res\\HorizontalScrollBarLeftArrow.bmp"
+IDB_HORIZONTAL_SCROLLBAR_RIGHTARROW BITMAP                  "res\\HorizontalScrollBarRightArrow.bmp"
+IDB_HORIZONTAL_SCROLLBAR_SPAN BITMAP                  "res\\HorizontalScrollBarSpan.bmp"
+IDB_HORIZONTAL_SCROLLBAR_THUMB BITMAP                  "res\\HorizontalScrollBarThumb.bmp"
+IDB_VERTICLE_SCROLLBAR_BOTTOM BITMAP                  "res\\VerticleScrollBarDownArrow.bmp"
+IDB_VERTICLE_SCROLLBAR_SPAN BITMAP                  "res\\VerticleScrollBarSpan.bmp"
+IDB_VERTICLE_SCROLLBAR_THUMB BITMAP                  "res\\VerticleScrollBarThumb.bmp"
+IDB_VERTICLE_SCROLLBAR_TOP BITMAP                  "res\\VerticleScrollbarTop.bmp"
+IDB_VERTICLE_SCROLLBAR_UPARROW BITMAP                  "res\\VerticleScrollBarUpArrow.bmp"
+IDB_VERTICLE_SCROLLBAR_DOWNARROW BITMAP                  "res\\VerticleScrollBarDownArrow.bmp"
+IDB_BG_INFOR            BITMAP                  "res\\bg_infor.bmp"
+IDB_INFOR_THYROID_ST2_BMP BITMAP                  "res\\Acq_btn_infor_on.bmp"
+IDB_INFOR_THYROID_ST1_BMP BITMAP                  "res\\Acq_btn_infor1.bmp"
+IDB_ACQ_THYROID_ST1_BMP BITMAP                  "res\\Acq_btn_Acq.bmp"
+IDB_ACQ_THYROID_ST2_BMP BITMAP                  "res\\Acq_btn_Acq_on.bmp"
+IDB_ANA_THYROID_ST2_BMP BITMAP                  "res\\Acq_btn_Anal_on1.bmp"
+IDB_ANA_THYROID_ST1_BMP BITMAP                  "res\\Acq_btn_Anal1.bmp"
+IDB_PRINT_THYROID_ST2_BMP BITMAP                  "res\\Acq_btn_Print_on.bmp"
+IDB_PRINT_THYROID_ST1_BMP BITMAP                  "res\\Acq_btn_Print1.bmp"
+IDB_BG_INFOR_RIGHT      BITMAP                  "res\\bg_infor_right.bmp"
+IDB_PRESET_EXIT1        BITMAP                  "res\\PresetExit1.bmp"
+IDB_PRESET_EXIT2        BITMAP                  "res\\PresetExit2.bmp"
+IDB_PRESET_SEL1         BITMAP                  "res\\PresetSelect1.bmp"
+IDB_PRESET_SEL2         BITMAP                  "res\\PresetSelect2.bmp"
+IDB_SUMBTN1             BITMAP                  "res\\acq_btn_summ.bmp"
+IDB_SUMBTN2             BITMAP                  "res\\acq_btn_summ_on.bmp"
+IDB_INFORBTN1           BITMAP                  "res\\acq_btn_information.bmp"
+IDB_INFORBTN2           BITMAP                  "res\\acq_btn_information_on.bmp"
+IDB_ANABTN1             BITMAP                  "res\\Acq_btn_Anal.bmp"
+IDB_ANABTN2             BITMAP                  "res\\Acq_btn_Anal_on.bmp"
+IDB_PARABTN1            BITMAP                  "res\\acq_btn_Para.bmp"
+IDB_PARABTN2            BITMAP                  "res\\acq_btn_Para_on.bmp"
+IDB_STOPCONDBTN1        BITMAP                  "res\\acq_btn_stop.bmp"
+IDB_STOPCONDBTN2        BITMAP                  "res\\acq_btn_stop_on.bmp"
+IDB_ACQBTN1_BMP         BITMAP                  "res\\tap_btn1.bmp"
+IDB_DISPLAYBTN_BMP      BITMAP                  "res\\tap_btn2.bmp"
+XSB_H_DIS               BITMAP                  "res\\XSB_H_Dis.bmp"
+XSB_H_DN                BITMAP                  "res\\XSB_H_Dn.bmp"
+XSB_H_HOT               BITMAP                  "res\\XSB_H_Hot.bmp"
+XSB_H_UP                BITMAP                  "res\\XSB_H_Up.bmp"
+XSB_V_DIS               BITMAP                  "res\\XSB_V_Dis.bmp"
+XSB_V_DN                BITMAP                  "res\\XSB_V_Dn.bmp"
+XSB_V_HOT               BITMAP                  "res\\XSB_V_Hot.bmp"
+XSB_V_UP                BITMAP                  "res\\XSB_V_Up.bmp"
+IDB_PAGE_MARGIN         BITMAP                  "res\\Margins.bmp"
+IDB_BITMAP_LCDATABASE   BITMAP                  "res\\Localdatase.bmp"
+IDB_BITMAP_FOLDER_YELLOW BITMAP                  "res\\folder_yellow.bmp"
+IDB_BITMAP_STUDYLIST_MANAGER BITMAP                  "res\\StudyListManger.bmp"
+IDB_BITMAP_SERIESLIST_MANAGER BITMAP                  "res\\serieslistmanger.BMP"
+IDB_BITMAP_SCHEDULER    BITMAP                  "res\\scheduler.bmp"
+IDB_BITMAP10            BITMAP                  "res\\bitmap10.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\Yn_icon.ico"
+IDR_YanuCamTYPE         ICON                    "res\\YanuCamDoc.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_MAINFRAME TOOLBAR  16, 16
+BEGIN
+    BUTTON      ID_FILE_NEW
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_EDIT_CUT
+    BUTTON      ID_EDIT_COPY
+    BUTTON      ID_EDIT_PASTE
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    BUTTON      ID_APP_ABOUT
+END
+
+IDR_MAINFRAME_256 TOOLBAR  16, 16
+BEGIN
+    BUTTON      ID_FILE_NEW
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_EDIT_CUT
+    BUTTON      ID_EDIT_COPY
+    BUTTON      ID_EDIT_PASTE
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    BUTTON      ID_APP_ABOUT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU 
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                ID_FILE_NEW
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "&Save\tCtrl+S",               ID_FILE_SAVE
+        MENUITEM "Save &As...",                 ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           ID_FILE_PRINT
+        MENUITEM "Print Pre&view",              ID_FILE_PRINT_PREVIEW
+        MENUITEM "P&rint Setup...",             ID_FILE_PRINT_SETUP
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               ID_EDIT_UNDO
+        MENUITEM SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+V",              ID_EDIT_PASTE
+    END
+    POPUP "&View"
+    BEGIN
+        POPUP "&Toolbars and Docking Windows"
+        BEGIN
+            MENUITEM "<placeholder>",               ID_VIEW_TOOLBAR
+        END
+        MENUITEM "&Status Bar",                 ID_VIEW_STATUS_BAR
+        POPUP "&Application Look"
+        BEGIN
+            MENUITEM "Windows &2000",               ID_VIEW_APPLOOK_WIN_2000
+            MENUITEM "Office &XP",                  ID_VIEW_APPLOOK_OFF_XP
+            MENUITEM "&Windows XP",                 ID_VIEW_APPLOOK_WIN_XP
+            MENUITEM "Office 200&3",                ID_VIEW_APPLOOK_OFF_2003
+            MENUITEM "Visual Studio.NET 200&5",     ID_VIEW_APPLOOK_VS_2005
+            POPUP "Office 200&7"
+            BEGIN
+                MENUITEM "&Blue Style",                 ID_VIEW_APPLOOK_OFF_2007_BLUE
+                MENUITEM "B&lack Style",                ID_VIEW_APPLOOK_OFF_2007_BLACK
+                MENUITEM "&Silver Style",               ID_VIEW_APPLOOK_OFF_2007_SILVER
+                MENUITEM "&Aqua Style",                 ID_VIEW_APPLOOK_OFF_2007_AQUA
+            END
+        END
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About YanuCam...",           ID_APP_ABOUT
+    END
+    POPUP "Dialog"
+    BEGIN
+        MENUITEM "Calling",                     32795
+    END
+END
+
+IDR_POPUP_EDIT MENU 
+BEGIN
+    POPUP "Edit"
+    BEGIN
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+V",              ID_EDIT_PASTE
+    END
+END
+
+IDR_THEME_MENU MENU 
+BEGIN
+    MENUITEM "Office 2007 (&Blue Style)",   ID_VIEW_APPLOOK_OFF_2007_BLUE
+    MENUITEM "Office 2007 (B&lack Style)",  ID_VIEW_APPLOOK_OFF_2007_BLACK
+    MENUITEM "Office 2007 (&Silver Style)", ID_VIEW_APPLOOK_OFF_2007_SILVER
+    MENUITEM "Office 2007 (&Aqua Style)",   ID_VIEW_APPLOOK_OFF_2007_AQUA
+END
+
+IDR_MENU_CLR_MAP MENU 
+BEGIN
+    POPUP "Color Map"
+    BEGIN
+        MENUITEM "B/W",                         IDR_MN_BW
+        MENUITEM "B/W Inverse",                 IDR_MN_BW_INVERSE
+        MENUITEM "Hot",                         IDR_MN_HOT
+        MENUITEM "Cool",                        IDR_MN_COOL
+        MENUITEM "Spring",                      32802
+        MENUITEM "Summer",                      IDR_MN_SUMMER
+        MENUITEM "Autumn",                      32805
+        MENUITEM "Winter",                      32806
+        MENUITEM "Bone",                        32814
+        MENUITEM "Copper",                      32807
+        MENUITEM "Pink",                        32808
+    END
+END
+
+IDR_MENU2 MENU 
+BEGIN
+    POPUP "Patient"
+    BEGIN
+        MENUITEM "&Register",                   ID_PATIENT_REGISTER
+        MENUITEM "&Refresh...",                 ID_PATIENT_REFRESH
+        MENUITEM SEPARATOR
+        MENUITEM "&Close Browser",              ID_PATIENT_CLOSEBROWSER
+    END
+    POPUP "Edit"
+    BEGIN
+        MENUITEM "Modify",                      ID_EDIT_CORRECT
+        MENUITEM "&Delete",                     ID_EDIT_DELETE
+        MENUITEM SEPARATOR
+        MENUITEM "&View Scheduled Date",        ID_EDIT_VIEWSCHEDULEDDATE
+        MENUITEM "Clear Scheduler",             ID_EDIT_CLEARSCHEDULER
+    END
+    POPUP "Filter"
+    BEGIN
+        MENUITEM "Searching",                   ID_FILTER_SETFILLTER
+    END
+END
+
+IDR_MENU1 MENU 
+BEGIN
+    POPUP "Selection"
+    BEGIN
+        MENUITEM "Select",                      IDR_MN_SELECT
+        MENUITEM "UnSelect",                    32773
+        MENUITEM "Insert",                      32774
+    END
+END
+
+IDR_MENU_FILTER MENU 
+BEGIN
+    POPUP "Filters"
+    BEGIN
+        MENUITEM "None",                        32838
+        MENUITEM "Gaussian Blur...",            32809
+        MENUITEM "Median...",                   32810
+        MENUITEM "Mean...",                     32811
+        MENUITEM "Minimum...",                  ID_MN_MINIMUM
+        MENUITEM "Maximum...",                  32813
+    END
+END
+
+IDR_MENU4 MENU 
+BEGIN
+    POPUP "FrameCompare"
+    BEGIN
+        MENUITEM "&Copy",                       IDB_FRAME_COMPARE_COPY
+        MENUITEM "&Paste",                      IDB_FRAME_COMPARE_PASTE
+        MENUITEM "&Save",                       ID_FRAME_COMPARE_SAVE
+        MENUITEM "&Delete",                     IDB_FRAME_COMPARE_DELETE
+    END
+END
+
+IDR_MENU5 MENU 
+BEGIN
+    POPUP "Filters"
+    BEGIN
+        MENUITEM "None",                        32839
+        MENUITEM "Gaussian Blur...",            IDB_MENU_GAUSS1
+        MENUITEM "Median...",                   IDB_MENU_MED1
+        MENUITEM "Mean...",                     IDB_MENU_MEAN1
+        MENUITEM "Minimum...",                  IDB_MENU_MIN1
+        MENUITEM "Maximum...",                  IDB_MENU_MAX1
+    END
+END
+
+IDR_MENU6 MENU 
+BEGIN
+    POPUP "Filters"
+    BEGIN
+        MENUITEM "None",                        32840
+        MENUITEM "Gaussian Blur...",            IDB_MENU_GAUSS2
+        MENUITEM "Median...",                   IDB_MENU_MED2
+        MENUITEM "Mean...",                     IDB_MENU_MEAN2
+        MENUITEM "Minimum...",                  IDB_MENU_MIN2
+        MENUITEM "Maximum...",                  IDB_MENU_MAX2
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS 
+BEGIN
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL
+    "P",            ID_FILE_PRINT,          VIRTKEY, CONTROL
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL
+    VK_BACK,        ID_EDIT_UNDO,           VIRTKEY, ALT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY 
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 170, 62
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About JanuCam"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,14,14,21,20
+    LTEXT           "JanuCam, Version 1.0",IDC_STATIC,42,14,114,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2013",IDC_STATIC,42,26,114,8
+    DEFPUSHBUTTON   "OK",IDOK,113,41,50,14,WS_GROUP
+END
+
+IDD_NEW_THYROID_ACQ DIALOGEX 0, 0, 851, 470
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Thyroid Study"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_THYROID_CTRL_TAB DIALOGEX 0, 0, 317, 183
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_THYROID_INFOR_TAB DIALOGEX 0, 0, 586, 438
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_BORDER | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_THYROID_ACQ_TAB DIALOGEX 0, 0, 454, 264
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_BORDER | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_THYROID_ANA_TAB DIALOGEX 0, 0, 382, 312
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_BORDER | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Dialog3",IDC_STATIC,156,104,24,8
+END
+
+IDD_THYROID_CPPY DIALOGEX 0, 0, 316, 182
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_BORDER | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Dialog4",IDC_STATIC,119,62,24,8
+END
+
+IDD_PATIENT_EDIT DIALOGEX 0, 0, 194, 274
+STYLE DS_SETFONT | WS_POPUP | WS_BORDER | WS_SYSMENU
+FONT 10, "Microsoft Sans Serif", 400, 0, 0x0
+BEGIN
+    LTEXT           "Patient",IDC_STATIC,18,15,24,8
+    LTEXT           "Full Name",IDC_STATIC,18,36,32,8
+    LTEXT           "Patient ID",IDC_STATIC,18,58,30,8
+    LTEXT           "Date of Birth",IDC_STATIC,18,82,37,8
+    LTEXT           "Sex",IDC_STATIC,18,107,13,8
+    LTEXT           "Study Name",IDC_STATIC,18,132,38,8
+    LTEXT           "Study Date",IDC_STATIC,18,159,34,8
+    LTEXT           "Database",IDC_STATIC,18,186,31,8
+    LTEXT           "Series",IDC_STATIC,18,211,21,8
+    EDITTEXT        IDC_EDIT1,69,33,106,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT2,69,55,106,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_DATETIMEPICKER1,"SysDateTimePick32",DTS_RIGHTALIGN | WS_TABSTOP,69,79,106,15
+    CONTROL         "Male",IDC_RADIO1,"Button",BS_AUTORADIOBUTTON,69,106,31,10
+    CONTROL         "Female",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,113,106,39,10
+    COMBOBOX        IDC_COMBO1,69,130,106,110,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_DATETIMEPICKER2,"SysDateTimePick32",DTS_RIGHTALIGN | WS_TABSTOP,69,156,106,15
+    EDITTEXT        IDC_EDIT3,69,208,106,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO2,69,184,106,80,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_ACQ_SUBTAB_CTRL DIALOGEX 0, 0, 409, 284
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_CLIPCHILDREN | WS_SYSMENU
+EXSTYLE WS_EX_CLIENTEDGE
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_ACQ_TAB DIALOGEX 0, 0, 667, 385
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_BORDER | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_ACQ_DISPLAYTAB DIALOGEX 0, 0, 665, 391
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_BORDER | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "display",IDC_STATIC,69,82,23,8
+END
+
+IDD_ACQ_ACQ_SUBTAB_CTRL DIALOGEX 0, 0, 649, 405
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_THYROID_SUM_TAB DIALOGEX 0, 0, 316, 183
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Sumtab",IDC_STATIC,88,54,25,8
+END
+
+IDD_THYROID_INFO_TAB DIALOGEX 0, 0, 316, 183
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_BORDER | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_EDIT1,61,26,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT2,62,51,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT3,69,79,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT4,68,104,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT5,81,133,40,14,ES_AUTOHSCROLL
+END
+
+IDD_THYROID_PARA_TAB DIALOGEX 0, 0, 316, 183
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_BORDER | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    COMBOBOX        IDC_COMBO1,57,26,48,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO2,65,53,48,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO3,63,78,48,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO4,68,104,48,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO5,74,132,48,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_THYROID_STOP_NEW DIALOGEX 0, 0, 316, 183
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_BORDER | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "stop",IDC_STATIC,97,54,15,8
+END
+
+IDD_THYROID_ACQ_ANALYZER_SUBTAB DIALOGEX 0, 0, 316, 183
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_BORDER | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "analyser",IDC_STATIC,97,54,28,8
+END
+
+IDD_HEAD_FOOT_DLG DIALOGEX 0, 0, 333, 265
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    PUSHBUTTON      "Cancel",IDCANCEL,218,244,50,14
+    DEFPUSHBUTTON   "OK",IDOK,81,244,50,14
+    LTEXT           "Header:",IDC_STATIC,21,18,27,8
+    COMBOBOX        IDC_CBFHEAD,55,17,174,180,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CBSHEAD,241,16,48,74,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDHEAD,57,35,234,53,ES_MULTILINE | ES_AUTOHSCROLL
+    CONTROL         "",IDC_STATIC,"Static",SS_ETCHEDFRAME,7,96,319,1
+    LTEXT           "Content:",IDC_STATIC,17,105,30,8
+    COMBOBOX        IDC_CBFCORPO,57,103,174,133,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CBSCORPO,242,103,48,83,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDPAGE,58,124,233,21,ES_MULTILINE | ES_AUTOHSCROLL
+    CONTROL         "",IDC_STATIC,"Static",SS_ETCHEDFRAME,7,153,319,1
+    LTEXT           "Footers",IDC_STATIC,21,163,26,8
+    COMBOBOX        IDC_CBFFOOTER,55,162,174,81,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CBSFOOTER,241,161,48,68,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDFOOTER,57,180,234,53,ES_MULTILINE | ES_AUTOHSCROLL
+END
+
+IDD_MARGIN DIALOGEX 0, 0, 245, 248
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,53,226,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,174,226,50,14
+    LTEXT           "Top:",IDC_STATIC,101,14,16,8
+    CONTROL         453,IDC_STATIC,"Static",SS_BITMAP,69,44,99,119
+    EDITTEXT        IDC_ED_MMUP,79,25,44,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN1,"msctls_updown32",UDS_ARROWKEYS,125,25,11,14
+    LTEXT           "Left:",IDC_STATIC,29,86,16,8
+    EDITTEXT        IDC_ED_MMSX,7,97,44,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN3,"msctls_updown32",UDS_ARROWKEYS,53,97,11,14
+    LTEXT           "Bottom:",IDC_STATIC,105,171,26,8
+    EDITTEXT        IDC_ED_MMDOWN,83,182,44,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN4,"msctls_updown32",UDS_ARROWKEYS,129,182,11,14
+    LTEXT           "Right:",IDC_STATIC,193,88,20,8
+    EDITTEXT        IDC_ED_MMDX,171,99,44,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN2,"msctls_updown32",UDS_ARROWKEYS,217,99,11,14
+END
+
+IDD_IMAGE_SELECT_DLG DIALOGEX 0, 0, 771, 410
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Image Selection"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_PATIENT_MANAGER DIALOGEX 0, 0, 677, 407
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Patient Manager"
+MENU IDR_MENU2
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_PATIENT_NEW DIALOGEX 0, 0, 244, 239
+STYLE DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Patient Registration"
+FONT 10, "Microsoft Sans Serif", 400, 0, 0x0
+BEGIN
+    LTEXT           "Patient :",IDC_STATIC,14,7,28,8
+    LTEXT           "Full Name",IDC_STATIC,14,22,32,8
+    LTEXT           "Patient ID",IDC_STATIC,14,41,30,8
+    LTEXT           "Sex",IDC_STATIC,14,86,13,8
+    CONTROL         "Male",IDC_RADIO1,"Button",BS_AUTORADIOBUTTON,62,84,31,10
+    CONTROL         "Female",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,154,85,39,10
+    LTEXT           "Study",IDC_STATIC,14,107,18,8
+    LTEXT           "Study Name",IDC_STATIC,14,130,38,8
+    LTEXT           "Study Date",IDC_STATIC,14,145,34,8
+    LTEXT           "Database",IDC_STATIC,14,173,31,8
+    LTEXT           "Series",IDC_STATIC,14,192,21,8
+    EDITTEXT        IDC_EDIT1,60,20,139,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT3,60,187,139,14,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_EDIT2,60,38,139,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_DATETIMEPICKER1,"SysDateTimePick32",DTS_RIGHTALIGN | DTS_SHORTDATECENTURYFORMAT | WS_TABSTOP,60,56,139,15,WS_EX_RIGHT
+    COMBOBOX        IDC_COMBO1,60,124,139,105,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_DATETIMEPICKER2,"SysDateTimePick32",DTS_RIGHTALIGN | DTS_SHORTDATECENTURYFORMAT | WS_TABSTOP,60,144,139,15
+    COMBOBOX        IDC_COMBO2,60,170,139,105,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "(mmddyy)",IDC_STATIC,14,67,31,8
+    LTEXT           "(mmddyy)",IDC_STATIC,14,155,31,8
+    LTEXT           "Date of Birth",IDC_STATIC,14,58,42,8
+END
+
+IDD_CORRECT_PATIENTMANAGER DIALOGEX 0, 0, 235, 264
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Modification"
+FONT 10, "Microsoft Sans Serif", 400, 0, 0x0
+BEGIN
+    LTEXT           "Patient :",IDC_STATIC,15,7,28,8
+    LTEXT           "Full Name",IDC_STATIC,15,22,32,8
+    LTEXT           "Patient ID",IDC_STATIC,15,41,30,8
+    LTEXT           "Date of Birth",IDC_STATIC,15,62,37,8
+    LTEXT           "Sex",IDC_STATIC,15,86,13,8
+    CONTROL         "Male",IDC_RADIO1,"Button",BS_AUTORADIOBUTTON,62,84,31,10
+    CONTROL         "Female",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,154,85,39,10
+    LTEXT           "Study",IDC_STATIC,15,107,18,8
+    LTEXT           "Study Name",IDC_STATIC,15,130,38,8
+    LTEXT           "Study Date",IDC_STATIC,15,148,34,8
+    LTEXT           "Database",IDC_STATIC,15,167,31,8
+    LTEXT           "Series",IDC_STATIC,15,186,21,8
+    EDITTEXT        IDC_EDIT1,57,20,139,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT3,57,182,139,14,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_EDIT2,57,38,139,14,ES_AUTOHSCROLL | WS_DISABLED
+    CONTROL         "",IDC_DATETIMEPICKER1,"SysDateTimePick32",DTS_RIGHTALIGN | WS_TABSTOP,57,56,139,14
+    COMBOBOX        IDC_COMBO1,57,125,139,105,CBS_DROPDOWN | CBS_SORT | WS_DISABLED | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_DATETIMEPICKER2,"SysDateTimePick32",DTS_RIGHTALIGN | WS_TABSTOP,57,145,139,14
+    COMBOBOX        IDC_COMBO2,57,166,139,105,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_GET_SCHEDULE DIALOGEX 0, 0, 165, 88
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Worklist"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "GetWorkList",IDOK,22,67,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,97,67,50,14
+    CONTROL         "",IDC_DATETIMEPICKER1,"SysDateTimePick32",DTS_RIGHTALIGN | WS_TABSTOP,39,22,106,15
+    LTEXT           "Date",IDC_STATIC,15,26,16,8
+END
+
+IDD_FILTER_SETTING DIALOGEX 0, 0, 261, 121
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Filter Specification"
+FONT 10, "Microsoft Sans Serif", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "Search",IDOK,56,100,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,163,100,50,14
+    LTEXT           "Patient Name",IDC_STATIC,23,7,37,8
+    LTEXT           "Date and Time",IDC_STATIC,22,32,46,8
+    LTEXT           "Study Name",IDC_STATIC,22,53,38,8
+    LTEXT           "Series",IDC_STATIC,25,74,21,8
+    LTEXT           "From",IDC_STATIC,73,32,17,8
+    LTEXT           "to",IDC_STATIC,172,33,8,8
+    COMBOBOX        IDC_COMBO1,104,7,142,107,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_DATETIMEPICKER1,"SysDateTimePick32",DTS_RIGHTALIGN | WS_TABSTOP,104,30,62,15
+    CONTROL         "",IDC_DATETIMEPICKER2,"SysDateTimePick32",DTS_RIGHTALIGN | WS_TABSTOP,184,29,62,15
+    COMBOBOX        IDC_COMBO3,104,52,142,62,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT1,104,71,62,14,ES_AUTOHSCROLL
+END
+
+IDD_NEW_BREAST_ACQ DIALOGEX 0, 0, 851, 470
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Breast Study"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_NEW_JOINT_ACQ DIALOGEX 0, 0, 851, 470
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Joint Study"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_ADD_CAM_PRESET DIALOGEX 0, 0, 180, 111
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Adding Camera Preset"
+FONT 10, "Microsoft Sans Serif", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,28,90,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,112,90,50,14
+    LTEXT           "Preset Name",IDC_STATIC,16,17,42,8
+    LTEXT           "Energy Center(keV)",IDC_STATIC,16,43,64,8
+    LTEXT           "Width(%)",IDC_STATIC,16,70,28,8
+    EDITTEXT        IDC_EDIT1,79,15,84,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_PEAK1,79,40,84,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT4,79,67,84,14,ES_AUTOHSCROLL
+END
+
+IDD_GAUSS_DLG DIALOGEX 0, 0, 163, 70
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Gaussian Filter"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,19,49,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,95,49,50,14
+    LTEXT           "Sigma(Radius)",IDC_STATIC,15,20,46,8
+    EDITTEXT        IDC_EDIT1,65,17,61,14,ES_AUTOHSCROLL
+    LTEXT           "Pixels",IDC_STATIC,129,19,19,8
+END
+
+IDD_MEDIAN_DLG DIALOGEX 0, 0, 167, 77
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Median Filter"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,25,56,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,103,56,50,14
+    LTEXT           "Window Size\n(Odd No.&& >1)",IDC_STATIC,7,22,49,23
+    EDITTEXT        IDC_EDIT1,64,22,52,14,ES_AUTOHSCROLL
+    LTEXT           "Pixels",IDC_STATIC,121,25,19,8
+END
+
+IDD_MEAN_FILTER DIALOGEX 0, 0, 156, 72
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Mean Filter"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,18,51,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,99,51,50,14
+    LTEXT           "Radius\n(Odd No.&&>1)",IDC_STATIC,13,22,51,21
+    EDITTEXT        IDC_EDIT1,61,23,49,14,ES_AUTOHSCROLL
+    LTEXT           "Pixels",IDC_STATIC,113,26,19,8
+END
+
+IDD_MAX_FILTER DIALOGEX 0, 0, 172, 70
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Maximum Setting"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,21,49,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,96,49,50,14
+    LTEXT           "Window Size\n(Odd No.&& >1)",IDC_STATIC,19,15,48,24
+    EDITTEXT        IDC_EDIT1,73,17,60,14,ES_AUTOHSCROLL
+END
+
+IDD_MIN_FILTER DIALOGEX 0, 0, 174, 70
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Minimum Setting"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,30,49,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,117,49,50,14
+    LTEXT           "Window Size\n(Odd No.&& >1)",IDC_STATIC,19,16,50,29
+    EDITTEXT        IDC_EDIT1,77,17,48,14,ES_AUTOHSCROLL
+END
+
+IDD_INTENSITY_GRAPH_DETAIL DIALOGEX 0, 0, 529, 490
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Detail of Intensity Graph "
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_IMAGE_ANA_DETAIL DIALOGEX 0, 0, 851, 470
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION " Image Analysis  Detail"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_QC_DLG DIALOGEX 0, 0, 851, 471
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Weekly Quality Control Test of JanuCam"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_DAILY_DC_DLG DIALOGEX 0, 0, 851, 471
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Daily Quality Control Test of JanuCam"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_COLOR_THRESHOLD1 DIALOGEX 0, 0, 293, 370
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Color and Threshold"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "TODO: <Company name>"
+            VALUE "FileDescription", "TODO: <File description>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "YanuCam.exe"
+            VALUE "LegalCopyright", "TODO: (c) <Company name>.  All rights reserved."
+            VALUE "OriginalFilename", "YanuCam.exe"
+            VALUE "ProductName", "TODO: <Product name>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 163
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 55
+    END
+
+    IDD_NEW_THYROID_ACQ, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 844
+        VERTGUIDE, 58
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 463
+    END
+
+    IDD_THYROID_CTRL_TAB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 310
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 176
+    END
+
+    IDD_THYROID_INFOR_TAB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 579
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 431
+    END
+
+    IDD_THYROID_ACQ_TAB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 447
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 257
+    END
+
+    IDD_THYROID_ANA_TAB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 375
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 305
+    END
+
+    IDD_THYROID_CPPY, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 175
+    END
+
+    IDD_PATIENT_EDIT, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 187
+        VERTGUIDE, 18
+        VERTGUIDE, 69
+        VERTGUIDE, 175
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 267
+        HORZGUIDE, 19
+        HORZGUIDE, 40
+        HORZGUIDE, 62
+        HORZGUIDE, 86
+        HORZGUIDE, 111
+        HORZGUIDE, 136
+        HORZGUIDE, 163
+        HORZGUIDE, 190
+        HORZGUIDE, 215
+    END
+
+    IDD_ACQ_SUBTAB_CTRL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 402
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 277
+    END
+
+    IDD_ACQ_TAB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 660
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 378
+    END
+
+    IDD_ACQ_DISPLAYTAB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 658
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 384
+    END
+
+    IDD_ACQ_ACQ_SUBTAB_CTRL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 642
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 398
+    END
+
+    IDD_THYROID_SUM_TAB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 176
+    END
+
+    IDD_THYROID_INFO_TAB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 176
+    END
+
+    IDD_THYROID_PARA_TAB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 176
+    END
+
+    IDD_THYROID_STOP_NEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 176
+    END
+
+    IDD_THYROID_ACQ_ANALYZER_SUBTAB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 176
+    END
+
+    IDD_HEAD_FOOT_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 326
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 258
+    END
+
+    IDD_MARGIN, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 238
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 240
+    END
+
+    IDD_IMAGE_SELECT_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 764
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 403
+    END
+
+    IDD_PATIENT_MANAGER, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 670
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 400
+    END
+
+    IDD_PATIENT_NEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 237
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 232
+    END
+
+    IDD_CORRECT_PATIENTMANAGER, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 257
+    END
+
+    IDD_GET_SCHEDULE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 158
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 81
+    END
+
+    IDD_FILTER_SETTING, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 254
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 114
+    END
+
+    IDD_NEW_BREAST_ACQ, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 844
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 463
+    END
+
+    IDD_NEW_JOINT_ACQ, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 844
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 463
+    END
+
+    IDD_ADD_CAM_PRESET, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 173
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 104
+    END
+
+    IDD_GAUSS_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 156
+        TOPMARGIN, 6
+        BOTTOMMARGIN, 63
+    END
+
+    IDD_MEDIAN_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 160
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 70
+    END
+
+    IDD_MEAN_FILTER, DIALOG
+    BEGIN
+        LEFTMARGIN, 6
+        RIGHTMARGIN, 149
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 65
+    END
+
+    IDD_MAX_FILTER, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 165
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 63
+    END
+
+    IDD_MIN_FILTER, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 167
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 63
+    END
+
+    IDD_INTENSITY_GRAPH_DETAIL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 522
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 483
+    END
+
+    IDD_IMAGE_ANA_DETAIL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 844
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 463
+    END
+
+    IDD_QC_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 844
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 464
+    END
+
+    IDD_DAILY_DC_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 844
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 464
+    END
+
+    IDD_COLOR_THRESHOLD1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 286
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 363
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Cursor
+//
+
+IDC_HANDCUR             CURSOR                  "res\\Handcur.cur"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDP_OLE_INIT_FAILED     "OLE initialization failed.  Make sure that the OLE libraries are the correct version."
+END
+
+STRINGTABLE 
+BEGIN
+    IDR_MAINFRAME           "YanuCam\n\nYanuCam\n\n\nYanuCam.Document\nYanuCam.Document"
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_APP_TITLE       "YanuCam"
+    AFX_IDS_IDLEMESSAGE     "Ready"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_FILE_NEW             "Create a new document\nNew"
+    ID_FILE_OPEN            "Open an existing document\nOpen"
+    ID_FILE_CLOSE           "Close the active document\nClose"
+    ID_FILE_SAVE            "Save the active document\nSave"
+    ID_FILE_SAVE_AS         "Save the active document with a new name\nSave As"
+    ID_FILE_PAGE_SETUP      "Change the printing options\nPage Setup"
+    ID_FILE_PRINT_SETUP     "Change the printer and printing options\nPrint Setup"
+    ID_FILE_PRINT           "Print the active document\nPrint"
+    ID_FILE_PRINT_DIRECT    "Print the active document using current options\nQuick Print"
+    ID_FILE_PRINT_PREVIEW   "Display full pages\nPrint Preview"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_APP_ABOUT            "Display program information, version number and copyright\nAbout"
+    ID_APP_EXIT             "Quit the application; prompts to save documents\nExit"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_FILE_MRU_FILE1       "Open this document"
+    ID_FILE_MRU_FILE2       "Open this document"
+    ID_FILE_MRU_FILE3       "Open this document"
+    ID_FILE_MRU_FILE4       "Open this document"
+    ID_FILE_MRU_FILE5       "Open this document"
+    ID_FILE_MRU_FILE6       "Open this document"
+    ID_FILE_MRU_FILE7       "Open this document"
+    ID_FILE_MRU_FILE8       "Open this document"
+    ID_FILE_MRU_FILE9       "Open this document"
+    ID_FILE_MRU_FILE10      "Open this document"
+    ID_FILE_MRU_FILE11      "Open this document"
+    ID_FILE_MRU_FILE12      "Open this document"
+    ID_FILE_MRU_FILE13      "Open this document"
+    ID_FILE_MRU_FILE14      "Open this document"
+    ID_FILE_MRU_FILE15      "Open this document"
+    ID_FILE_MRU_FILE16      "Open this document"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_NEXT_PANE            "Switch to the next window pane\nNext Pane"
+    ID_PREV_PANE            "Switch back to the previous window pane\nPrevious Pane"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_WINDOW_SPLIT         "Split the active window into panes\nSplit"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_EDIT_CLEAR           "Erase the selection\nErase"
+    ID_EDIT_CLEAR_ALL       "Erase everything\nErase All"
+    ID_EDIT_COPY            "Copy the selection and put it on the Clipboard\nCopy"
+    ID_EDIT_CUT             "Cut the selection and put it on the Clipboard\nCut"
+    ID_EDIT_FIND            "Find the specified text\nFind"
+    ID_EDIT_PASTE           "Insert Clipboard contents\nPaste"
+    ID_EDIT_REPEAT          "Repeat the last action\nRepeat"
+    ID_EDIT_REPLACE         "Replace specific text with different text\nReplace"
+    ID_EDIT_SELECT_ALL      "Select the entire document\nSelect All"
+    ID_EDIT_UNDO            "Undo the last action\nUndo"
+    ID_EDIT_REDO            "Redo the previously undone action\nRedo"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_VIEW_STATUS_BAR      "Show or hide the status bar\nToggle Status Bar"
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_SCSIZE          "Change the window size"
+    AFX_IDS_SCMOVE          "Change the window position"
+    AFX_IDS_SCMINIMIZE      "Reduce the window to an icon"
+    AFX_IDS_SCMAXIMIZE      "Enlarge the window to full size"
+    AFX_IDS_SCNEXTWINDOW    "Switch to the next document window"
+    AFX_IDS_SCPREVWINDOW    "Switch to the previous document window"
+    AFX_IDS_SCCLOSE         "Close the active window and prompts to save the documents"
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_SCRESTORE       "Restore the window to normal size"
+    AFX_IDS_SCTASKLIST      "Activate Task List"
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_PREVIEW_CLOSE   "Close print preview mode\nCancel Preview"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_STATUS_PANE1        "Pane 1"
+    IDS_STATUS_PANE2        "Pane 2"
+    IDS_TOOLBAR_STANDARD    "Standard"
+    IDS_TOOLBAR_CUSTOMIZE   "Customize..."
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_EDIT_MENU           "Edit"
+END
+
+STRINGTABLE 
+BEGIN
+    IDB_FRAME_COMPARE_COPY  "Create a new document\nCopy"
+    IDB_FRAME_COMPARE_PASTE "Create a new document\nPaste"
+    IDB_FRAME_COMPARE_DELETE "Create a new document\nDelete"
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#include "res\YanuCam.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#include "afxprint.rc"       // printing/print preview resources
+#if !defined(_AFXDLL)
+#include "afxribbon.rc"              // MFC ribbon and control bar resources
+#endif
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

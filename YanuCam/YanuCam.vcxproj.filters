@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Main">
+      <UniqueIdentifier>{4ecc50de-6234-45ad-876f-87bbaf9d55d8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Main\Patient">
+      <UniqueIdentifier>{1b42b8f9-fbf4-47c7-8ce5-eb1f20fcd05d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Function Support">
+      <UniqueIdentifier>{4986fbb5-912b-441b-8718-bc993478b40a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Thyroid study">
+      <UniqueIdentifier>{bcdb1bee-b296-412d-b1e2-2bafcb5f37d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Thyroid study\Acq Tab">
+      <UniqueIdentifier>{5f338f3e-e6d5-4ef8-a512-1737b65c81a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Thyroid study\Acq Tab\acq tab">
+      <UniqueIdentifier>{a16f3467-c6b8-4c07-999c-cbac5a6a01b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Thyroid study\Acq Tab\acq tab\det1graph">
+      <UniqueIdentifier>{f00adb0a-efcd-4abf-8061-5a8d890a0f14}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop, analyser tabs">
+      <UniqueIdentifier>{86960d75-e240-40ba-92d1-cbea1273f5cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Thyroid study\Acq Tab\display tab">
+      <UniqueIdentifier>{40a3c56d-3d50-49f5-84dc-7985c9c0a4b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Thyroid study\Acq Tab\Analysis Tab">
+      <UniqueIdentifier>{6188a39a-b1b1-41dc-b2cd-3a8f1dac509f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Thyroid study\Infor. Tab">
+      <UniqueIdentifier>{854de8c3-6ea2-4062-9a9b-b76d904ed76e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Thyroid study\Print Tab">
+      <UniqueIdentifier>{98b88cd9-ff41-44f7-95b4-793f57364ed1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Patient Manager">
+      <UniqueIdentifier>{217013bf-41f8-49e4-a547-452e70386c40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\QC">
+      <UniqueIdentifier>{c0719ac0-77a8-4c89-9d1d-d69eedc3790a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Color Table">
+      <UniqueIdentifier>{af128668-c994-4924-b836-0e138233ccf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Main">
+      <UniqueIdentifier>{af0d6082-a9ab-45ee-bf63-c173fbfc7399}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Main\Patient">
+      <UniqueIdentifier>{4c995aa5-022b-41f7-bd22-3660f353a067}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dicom library">
+      <UniqueIdentifier>{fb65e72b-454f-4590-a4fd-a8f45d8d581a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Thyroid study">
+      <UniqueIdentifier>{87e45b71-5683-46e1-858b-85329d44b901}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Thyroid study\Acq Tab">
+      <UniqueIdentifier>{4567fcfb-5810-4888-8ae0-1d40c1bf9a97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Thyroid study\Acq Tab\display tab">
+      <UniqueIdentifier>{ec9fed90-c625-4d29-a4aa-d764822425bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Thyroid study\Acq Tab\acq tab">
+      <UniqueIdentifier>{fcf9736f-e59a-4479-b73c-89a02f06ee8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Thyroid study\Acq Tab\acq tab\det1graph">
+      <UniqueIdentifier>{00198cdf-6455-468f-9162-0aa48e31f6dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop,analyser tabs">
+      <UniqueIdentifier>{7e83215b-46ec-48f9-994f-87ecc7075620}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Thyroid study\Infor.Tab">
+      <UniqueIdentifier>{f18ebe01-5a4f-4f4c-819c-c7450a27fcdb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Thyroid study\Print Tab">
+      <UniqueIdentifier>{5edcafb9-eea7-43d1-bab5-ce259d3572af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Thyroid study\Analysis Tab">
+      <UniqueIdentifier>{ce50d8e6-7a34-4402-867b-758a45eb2cfd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Patient Manager">
+      <UniqueIdentifier>{96fd20f7-2aab-49fa-9846-8159f43ec5af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BreastStd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ClientSocket.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FilterSetting.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JointStd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BufferDC.cpp">
+      <Filter>Source Files\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>Source Files\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Source Files\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="YanuCam.cpp">
+      <Filter>Source Files\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="YanuCamDoc.cpp">
+      <Filter>Source Files\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="YanuCamView.cpp">
+      <Filter>Source Files\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="EditPatient.cpp">
+      <Filter>Source Files\Main\Patient</Filter>
+    </ClCompile>
+    <ClCompile Include="NewPatient.cpp">
+      <Filter>Source Files\Main\Patient</Filter>
+    </ClCompile>
+    <ClCompile Include="ButtonNC.cpp">
+      <Filter>Source Files\Function Support</Filter>
+    </ClCompile>
+    <ClCompile Include="ButtonPNG.cpp">
+      <Filter>Source Files\Function Support</Filter>
+    </ClCompile>
+    <ClCompile Include="GuiButton.cpp">
+      <Filter>Source Files\Function Support</Filter>
+    </ClCompile>
+    <ClCompile Include="SkinBottomCtrl.cpp">
+      <Filter>Source Files\Function Support</Filter>
+    </ClCompile>
+    <ClCompile Include="SkinHeaderCtrl.cpp">
+      <Filter>Source Files\Function Support</Filter>
+    </ClCompile>
+    <ClCompile Include="SkinHorizontalScrollbar.cpp">
+      <Filter>Source Files\Function Support</Filter>
+    </ClCompile>
+    <ClCompile Include="SkinListCtrl.cpp">
+      <Filter>Source Files\Function Support</Filter>
+    </ClCompile>
+    <ClCompile Include="SkinVerticleScrollbar.cpp">
+      <Filter>Source Files\Function Support</Filter>
+    </ClCompile>
+    <ClCompile Include="PatientManager.cpp">
+      <Filter>Source Files\Thyroid study</Filter>
+    </ClCompile>
+    <ClCompile Include="ThyroidCtrlTab.cpp">
+      <Filter>Source Files\Thyroid study</Filter>
+    </ClCompile>
+    <ClCompile Include="ThyroidStd.cpp">
+      <Filter>Source Files\Thyroid study</Filter>
+    </ClCompile>
+    <ClCompile Include="AcqSubTabCtrl.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ThyroidAcq.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="AcqAcqSubTabCtrl.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab</Filter>
+    </ClCompile>
+    <ClCompile Include="AcqSubTab.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab</Filter>
+    </ClCompile>
+    <ClCompile Include="Det1Data.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClCompile>
+    <ClCompile Include="Det1Grph.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClCompile>
+    <ClCompile Include="DICOM.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClCompile>
+    <ClCompile Include="DrawROI.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClCompile>
+    <ClCompile Include="EnBitmap.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphwnd.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageProcessors.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClCompile>
+    <ClCompile Include="SpcData.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClCompile>
+    <ClCompile Include="TextProgressCtrl.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClCompile>
+    <ClCompile Include="AddCamPre.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop, analyser tabs</Filter>
+    </ClCompile>
+    <ClCompile Include="AnalyzerSubTab.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop, analyser tabs</Filter>
+    </ClCompile>
+    <ClCompile Include="NewStopCon.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop, analyser tabs</Filter>
+    </ClCompile>
+    <ClCompile Include="ThyroidInfoTab.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop, analyser tabs</Filter>
+    </ClCompile>
+    <ClCompile Include="ThyroidParaTab.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop, analyser tabs</Filter>
+    </ClCompile>
+    <ClCompile Include="ThyroidSumTab.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop, analyser tabs</Filter>
+    </ClCompile>
+    <ClCompile Include="AcqDisp.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\display tab</Filter>
+    </ClCompile>
+    <ClCompile Include="AnaROI.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ClrBk_Frm1.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ClrBk_Frm2.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ColorBar.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ColorCtrl_Frm1.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ColorCtrl_Frm2.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="CompareROI.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="CompareROI1.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="CompareROI_graph.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="DisSeriImgGrph.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="GaussDlg.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="HistData.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="HistGrph.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ImgAnaDetail.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ImgAnaDetailBG.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="InsityData.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="IntenGraphDetail.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="IntenGraphDetailBG.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="MaxFlt.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="MeanFlt.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="MedianFilt.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="MinFilt.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ROIGrph.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="Snake.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ThyroidAna.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ThyroidAna1.cpp">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ThyroidInfor.cpp">
+      <Filter>Source Files\Thyroid study\Infor. Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="FontNuc.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameSeries.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="HeadFoot.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="MarginNuc.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="MyBtnNuc.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="PrintFrame.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="PrintView.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="Selectimg.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="SelectimgDlg.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="SeriesImgBG.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="ThyroidCpy.cpp">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="CorrectPatientInfor.cpp">
+      <Filter>Source Files\Patient Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="GetWorkList.cpp">
+      <Filter>Source Files\Patient Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="PatientCtrl.cpp">
+      <Filter>Source Files\Patient Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="DataZoomin.cpp">
+      <Filter>Source Files\QC</Filter>
+    </ClCompile>
+    <ClCompile Include="DetZooGrph.cpp">
+      <Filter>Source Files\QC</Filter>
+    </ClCompile>
+    <ClCompile Include="QC.cpp">
+      <Filter>Source Files\QC</Filter>
+    </ClCompile>
+    <ClCompile Include="QCCal.cpp">
+      <Filter>Source Files\QC</Filter>
+    </ClCompile>
+    <ClCompile Include="QCCalDaily.cpp">
+      <Filter>Source Files\QC</Filter>
+    </ClCompile>
+    <ClCompile Include="QCDaily.cpp">
+      <Filter>Source Files\QC</Filter>
+    </ClCompile>
+    <ClCompile Include="Result_QC.cpp">
+      <Filter>Source Files\QC</Filter>
+    </ClCompile>
+    <ClCompile Include="BitmapPickerCombo.cpp">
+      <Filter>Source Files\Color Table</Filter>
+    </ClCompile>
+    <ClCompile Include="ClrBk.cpp">
+      <Filter>Source Files\Color Table</Filter>
+    </ClCompile>
+    <ClCompile Include="ColorCtrl.cpp">
+      <Filter>Source Files\Color Table</Filter>
+    </ClCompile>
+    <ClCompile Include="DicomLib.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CoolButtonNuc.cpp">
+      <Filter>Header Files\Thyroid study\Print Tab</Filter>
+    </ClCompile>
+    <ClCompile Include="WndResizer.cpp">
+      <Filter>Header Files\Patient Manager</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BufferDC.h">
+      <Filter>Source Files\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphwnd.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClInclude>
+    <ClInclude Include="SpcData.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClInclude>
+    <ClInclude Include="ClrBk_Frm1.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ClrBk_Frm2.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ColorBar.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ColorCtrl_Frm1.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ColorCtrl_Frm2.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="CompareROI1.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="CompareROI_graph.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="DisSeriImgGrph.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="HistGrph.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ROIGrph.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="Snake.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ThyroidAna1.h">
+      <Filter>Source Files\Thyroid study\Acq Tab\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameSeries.h">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="PrintFrame.h">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="PrintView.h">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="SeriesImgBG.h">
+      <Filter>Source Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="PatientCtrl.h">
+      <Filter>Source Files\Patient Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="DataZoomin.h">
+      <Filter>Source Files\QC</Filter>
+    </ClInclude>
+    <ClInclude Include="DetZooGrph.h">
+      <Filter>Source Files\QC</Filter>
+    </ClInclude>
+    <ClInclude Include="QC.h">
+      <Filter>Source Files\QC</Filter>
+    </ClInclude>
+    <ClInclude Include="QCCal.h">
+      <Filter>Source Files\QC</Filter>
+    </ClInclude>
+    <ClInclude Include="QCCalDaily.h">
+      <Filter>Source Files\QC</Filter>
+    </ClInclude>
+    <ClInclude Include="QCDaily.h">
+      <Filter>Source Files\QC</Filter>
+    </ClInclude>
+    <ClInclude Include="Result_QC.h">
+      <Filter>Source Files\QC</Filter>
+    </ClInclude>
+    <ClInclude Include="BitmapPickerCombo.h">
+      <Filter>Source Files\Color Table</Filter>
+    </ClInclude>
+    <ClInclude Include="ClrBk.h">
+      <Filter>Source Files\Color Table</Filter>
+    </ClInclude>
+    <ClInclude Include="ColorCtrl.h">
+      <Filter>Source Files\Color Table</Filter>
+    </ClInclude>
+    <ClInclude Include="MemDC1.h">
+      <Filter>Source Files\Color Table</Filter>
+    </ClInclude>
+    <ClInclude Include="BreastStd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ClientSocket.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DicomLib.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FilterSetting.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="JointStd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MyBtnNuc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>Header Files\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>Header Files\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>Header Files\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="YanuCam.h">
+      <Filter>Header Files\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="YanuCamDoc.h">
+      <Filter>Header Files\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="YanuCamView.h">
+      <Filter>Header Files\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="EditPatient.h">
+      <Filter>Header Files\Main\Patient</Filter>
+    </ClInclude>
+    <ClInclude Include="NewPatient.h">
+      <Filter>Header Files\Main\Patient</Filter>
+    </ClInclude>
+    <ClInclude Include="DicomDiction.h">
+      <Filter>Header Files\Dicom library</Filter>
+    </ClInclude>
+    <ClInclude Include="ThyroidCtrlTab.h">
+      <Filter>Header Files\Thyroid study</Filter>
+    </ClInclude>
+    <ClInclude Include="ThyroidStd.h">
+      <Filter>Header Files\Thyroid study</Filter>
+    </ClInclude>
+    <ClInclude Include="AcqSubTabCtrl.h">
+      <Filter>Header Files\Thyroid study\Acq Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ThyroidAcq.h">
+      <Filter>Header Files\Thyroid study\Acq Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="AcqDisp.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\display tab</Filter>
+    </ClInclude>
+    <ClInclude Include="AcqAcqSubTabCtrl.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab</Filter>
+    </ClInclude>
+    <ClInclude Include="AcqSubTab.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab</Filter>
+    </ClInclude>
+    <ClInclude Include="Det1Data.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClInclude>
+    <ClInclude Include="Det1Grph.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClInclude>
+    <ClInclude Include="DICOM.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClInclude>
+    <ClInclude Include="DrawROI.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClInclude>
+    <ClInclude Include="EnBitmap.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClInclude>
+    <ClInclude Include="ImageProcessors.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClInclude>
+    <ClInclude Include="TextProgressCtrl.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\det1graph</Filter>
+    </ClInclude>
+    <ClInclude Include="AddCamPre.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop,analyser tabs</Filter>
+    </ClInclude>
+    <ClInclude Include="AnalyzerSubTab.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop,analyser tabs</Filter>
+    </ClInclude>
+    <ClInclude Include="NewStopCon.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop,analyser tabs</Filter>
+    </ClInclude>
+    <ClInclude Include="ThyroidInfoTab.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop,analyser tabs</Filter>
+    </ClInclude>
+    <ClInclude Include="ThyroidParaTab.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop,analyser tabs</Filter>
+    </ClInclude>
+    <ClInclude Include="ThyroidSumTab.h">
+      <Filter>Header Files\Thyroid study\Acq Tab\acq tab\sum,infor,para,stop,analyser tabs</Filter>
+    </ClInclude>
+    <ClInclude Include="ThyroidInfor.h">
+      <Filter>Header Files\Thyroid study\Infor.Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="CoolButtonNuc.h">
+      <Filter>Header Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="FontNuc.h">
+      <Filter>Header Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="HeadFoot.h">
+      <Filter>Header Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="MarginNuc.h">
+      <Filter>Header Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="Selectimg.h">
+      <Filter>Header Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="SelectimgDlg.h">
+      <Filter>Header Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ThyroidCpy.h">
+      <Filter>Header Files\Thyroid study\Print Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="AnaROI.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="CompareROI.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="GaussDlg.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="HistData.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ImgAnaDetail.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ImgAnaDetailBG.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="InsityData.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="IntenGraphDetail.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="IntenGraphDetailBG.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="MaxFlt.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="MeanFlt.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="MedianFilt.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="MinFilt.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="ThyroidAna.h">
+      <Filter>Header Files\Thyroid study\Analysis Tab</Filter>
+    </ClInclude>
+    <ClInclude Include="CorrectPatientInfor.h">
+      <Filter>Header Files\Patient Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="GetWorkList.h">
+      <Filter>Header Files\Patient Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="PatientManager.h">
+      <Filter>Header Files\Patient Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="WndResizer.h">
+      <Filter>Header Files\Patient Manager</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\ .png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\123.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_bg2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_bg2_L.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_bg2_R.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Acq.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Acq.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Acq_on.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Acq_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Anal.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Anal.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Anal1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\..\..\sanghien icon\Acq_btn_Anal1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Anal1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Anal_on.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Anal_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Anal_on1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\..\..\sanghien icon\Acq_btn_Anal_on1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Anal_on1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_bar.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_finish.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_infor.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_infor1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_infor_on.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_infor_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_information.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_information.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_information_on.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_information_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_last.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_Para.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_Para.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_Para_on.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_Para_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Print1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Print1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Print_on.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acq_btn_Print_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_stop.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_stop.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_stop_on.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_stop_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_summ.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_summ.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_summ_on.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\acq_btn_summ_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acqbtn1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Acqbtn2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\addimg1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\background_right.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\background_top.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bar_grayScale.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bg_infor.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bg_infor.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bg_infor_right.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bg_infor_right.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bg_searc.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bg_top.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bg_workf.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bitmap10.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bitmap3.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_add.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_add_.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_beas.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_brea.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_cal_uni.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_cal_uni_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_Calculation.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_Calculation_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_color.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_daily_reset.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_daily_reset_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_dc.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_dc_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_del.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_del_.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_delete.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_delete_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_delete_roi.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_delete_roi_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_detail__inten.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_detail__inten_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_detail_inten.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_detail_inten_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_edit.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_ell.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_ell_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_filter.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_fram_compare.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_fram_compare_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_get_bg.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_get_bg_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_header.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_join.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_load_roi.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_load_roi_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_margin.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_open_img.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_open_img_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_pati.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_peak_det.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_peak_det_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_ploygon.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_ploygon_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_print.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_print_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_printset.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_qc.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_qc_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_rect.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_rect_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_refr.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_reset.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_reset_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_reset_roi.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_reset_roi_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_rotate.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_rotate_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_save.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_save_jpeg.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_save_jpeg1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_save_jpeg1_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_save_jpeg_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_save_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_save_roi.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_save_roi_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_sear.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_stud.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_thyr.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_update.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_update_en_uni.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_update_en_uni_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\btn_update_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_add.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_add_ON.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_delete.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_delete_ON.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_dir.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_dir_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_edit.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_edit_ON.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_fullscreen.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_fullscreen_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_infor.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_infor_ON.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_insert.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_insert_ON.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_open.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_pause.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_pause_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_play.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_play_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_refresh.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_refresh_ON.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_save.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_save_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_search.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_search_ON.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_stop.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_stop_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_sync.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\button_sync_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\ColumnHeaderEnd.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\ColumnHeaderSpan.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\ColumnHeaderStart.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Displaybtn1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Displaybtn2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\film_icon.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\folder_icon.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\folder_yellow.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\gray_ctrl.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\gray_in.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\gray_out.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\HorizontalScrollBarLeftArrow.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\HorizontalScrollBarRightArrow.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\HorizontalScrollBarSpan.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\HorizontalScrollBarThumb.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\icon_gray.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\icon_zoom.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\infor_box.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\infor_box2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\infor_box3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\JanuCamIcon2.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Localdatase.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Margins.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\patient_icon.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\png00001.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\png00002.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\png00003.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\png00004.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\png00005.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\png00006.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\PresetExit1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\PresetExit2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\PresetSelect1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\PresetSelect2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\print_box1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\scheduler.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Search_bar.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\serieslistmanger.BMP">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Study_breast.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Study_breast1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Study_joint.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Study_joint1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Study_last.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Study_thyroid.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Study_thyrowiz.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Study_title.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\StudyListManger.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\tap_btn1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\tap_btn1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\tap_btn1_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\tap_btn2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\tap_btn2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\tap_btn2_on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Toolbar.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Toolbar256.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\top.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\top_line.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="UserImages.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\VerticleScrollBarDownArrow.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\VerticleScrollBarSpan.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\VerticleScrollBarThumb.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\VerticleScrollbarTop.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\VerticleScrollBarUpArrow.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\XSB_H_Dis.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\XSB_H_Dn.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\XSB_H_Hot.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\XSB_H_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\XSB_V_Dis.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\XSB_V_Dn.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\XSB_V_Hot.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\XSB_V_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\YanuCam.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\YanuCamDoc.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Yn_icon.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoom_ctrl _on.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoom_ctrl.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoom_ctrl_hung.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoom_in.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoom_in_clr_min.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoom_in_full.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoom_out.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\Handcur.cur">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\YanuCam.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="YanuCam.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+</Project>
